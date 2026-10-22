@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Your Name</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 头部介绍 -->
+    <header id="about" class="hero">
+        <div class="container hero-content">
+            <div class="profile-pic">
+                <!-- 这里换成你的照片文件名，比如 img="profile.jpg" -->
+                <img src="https://via.placeholder.com/200" alt="Your Photo">
+            </div>
+            <div class="bio">
+                <h1>Your Name (你的名字)</h1>
+                <p class="title">Ph.D. Student / Researcher at XJTLU</p>
+                <p>Welcome to my personal website. I am a researcher focusing on [Your Research Area]. I am passionate about [Your Interests].</p>
+                <div class="social-links">
+                    <a href="#" target="_blank">Google Scholar</a> | 
+                    <a href="#" target="_blank">GitHub</a> | 
+                    <a href="#" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 论文发表部分 -->
+    <section id="publications" class="container">
+        <h2>Publications</h2>
+        
+        <!-- 筛选按钮 (JS 功能) -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="conference">Conference</button>
+            <button class="filter-btn" data-filter="journal">Journal</button>
+        </div>
+
+        <div class="pub-list">
+            <!-- 论文 1 -->
+            <div class="pub-item conference">
+                <h3>Title of Your First Paper</h3>
+                <p><strong>Your Name</strong>, Co-author A, Co-author B.</p>
+                <p><em>In Proceedings of the Conference Name (Conf 2023).</em></p>
+                <a href="#" class="btn">PDF</a> <a href="#" class="btn">Code</a>
+            </div>
+            <!-- 论文 2 -->
+            <div class="pub-item journal">
+                <h3>Title of Your Second Paper</h3>
+                <p>Co-author A, <strong>Your Name</strong>, Co-author C.</p>
+                <p><em>Journal of Your Field, 2024.</em></p>
+                <a href="#" class="btn">DOI</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <footer id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Email: your.email@example.com</p>
+            <p>Office: Room XXX, Building XXX, XJTLU</p>
+            <p style="margin-top: 20px; font-size: 0.9em; color: #888;">&copy; 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
