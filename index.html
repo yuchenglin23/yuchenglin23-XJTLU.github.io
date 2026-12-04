@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name - Personal Website</title>
+    <title>Yucheng Lin - Personal Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- 导航栏 -->
     <nav>
         <div class="nav-container">
-            <div class="logo">Your Name</div>
+            <div class="logo">Yucheng Lin</div>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#publications">Publications</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -23,47 +23,53 @@
     <header id="about" class="hero">
         <div class="container hero-content">
             <div class="profile-pic">
-                <!-- 这里换成你的照片文件名，比如 img="profile.jpg" -->
-                <img src="https://via.placeholder.com/200" alt="Your Photo">
+                <!-- Inline SVG monogram avatar (no external image dependency) -->
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Ccircle cx='90' cy='90' r='90' fill='%23123a5e'/%3E%3Ctext x='90' y='110' font-family='Arial, sans-serif' font-size='62' fill='white' text-anchor='middle'%3EYL%3C/text%3E%3C/svg%3E" alt="Yucheng Lin avatar">
             </div>
             <div class="bio">
-                <h1>yuchenglin (你的名字)</h1>
-                <p class="title">Ph.D. Student / Researcher at XJTLU</p>
-                <p>Welcome to my personal website. I am a researcher focusing on [Your Research Area]. I am passionate about [Your Interests].</p>
+                <h1>Yucheng Lin</h1>
+                <p class="title">Undergraduate Student, Xi'an Jiaotong-Liverpool University (XJTLU)</p>
+                <p>Welcome to my personal website. I am a student interested in
+                <strong>computer networks, distributed systems and data processing</strong>,
+                including socket programming, MapReduce / Spark pipelines and machine-learning
+                workflows.</p>
                 <div class="social-links">
-                    <a href="#" target="_blank">Google Scholar</a> | 
-                    <a href="#" target="_blank">GitHub</a> | 
-                    <a href="#" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/yuchenglin23" target="_blank">GitHub</a> |
+                    <a href="mailto:Yucheng.Lin23@student.xjtlu.edu.cn">Email</a>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- 论文发表部分 -->
-    <section id="publications" class="container">
-        <h2>Publications</h2>
-        
+    <!-- 课程项目部分 -->
+    <section id="projects" class="container">
+        <h2>Coursework Projects</h2>
+
         <!-- 筛选按钮 (JS 功能) -->
         <div class="filters">
             <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="conference">Conference</button>
-            <button class="filter-btn" data-filter="journal">Journal</button>
+            <button class="filter-btn" data-filter="conference">Networking</button>
+            <button class="filter-btn" data-filter="journal">Big Data</button>
         </div>
 
         <div class="pub-list">
-            <!-- 论文 1 -->
+            <!-- 项目 1 -->
             <div class="pub-item conference">
-                <h3>Title of Your First Paper</h3>
-                <p><strong>yuchenglin</strong>, Co-author A, Co-author B.</p>
-                <p><em>In Proceedings of the Conference Name (Conf 2023).</em></p>
-                <a href="#" class="btn">PDF</a> <a href="#" class="btn">Code</a>
+                <h3>TCP vs UDP: A Loopback Video-Streaming Comparison</h3>
+                <p><strong>Yucheng Lin</strong>.</p>
+                <p><em>CSI205TC Networking and Distributed Computing, Coursework Project, 2026.</em></p>
+                <p>A Python socket pair streams the same clip over TCP and UDP; Wireshark captures
+                are compared for connection setup, reliability, latency and loss behaviour.</p>
+                <a href="#" class="btn">Code</a>
             </div>
-            <!-- 论文 2 -->
+            <!-- 项目 2 -->
             <div class="pub-item journal">
-                <h3>Title of Your Second Paper</h3>
-                <p>Co-author A, <strong>yuchenglin</strong>, Co-author C.</p>
-                <p><em>Journal of Your Field, 2024.</em></p>
-                <a href="#" class="btn">DOI</a>
+                <h3>Word Count with Hadoop MapReduce and Apache Spark</h3>
+                <p><strong>Yucheng Lin</strong>.</p>
+                <p><em>CSI205TC Networking and Distributed Computing, Coursework Project, 2026.</em></p>
+                <p>The same text dataset is processed with Hadoop Streaming and PySpark; the two
+                frameworks are compared on implementation, execution flow, performance and scale.</p>
+                <a href="#" class="btn">Code</a>
             </div>
         </div>
     </section>
@@ -73,8 +79,8 @@
         <div class="container">
             <h2>Contact</h2>
             <p>Email: Yucheng.Lin23@student.xjtlu.edu.cn</p>
-            <p>Office: Room XXX, Building XXX, XJTLU</p>
-            <p style="margin-top: 20px; font-size: 0.9em; color: #888;">&copy; 2024 Your Name. All rights reserved.</p>
+            <p>GitHub: <a href="https://github.com/yuchenglin23" target="_blank" style="color:#9ec7e8">github.com/yuchenglin23</a></p>
+            <p style="margin-top: 20px; font-size: 0.9em; color: #888;">&copy; 2026 Yucheng Lin. All rights reserved.</p>
         </div>
     </footer>
 
